@@ -1,0 +1,1 @@
+# propertyshade-ios-pwa
